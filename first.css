@@ -1,0 +1,278 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .header {
+            background-color:#0f3460;
+            color: #fff;
+            padding: 18px 30px;
+            text-align: center;
+            border-bottom: 4px solid #e94560;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            letter-spacing: 2px;
+            margin-bottom: 2px;
+        }
+
+        .header .tagline {
+            font-size: 0.95em;
+            opacity: 0.85;
+            font-style: italic;
+        }
+
+        .nav {
+            background: #0f3460;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 0 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        .nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 24px;
+            font-weight: 600;
+            font-size: 1.02em;
+            border-radius: 4px;
+        }
+
+        .nav a:hover {
+            background: #d31d3b;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.9em;
+            color: #0f3460;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .events-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .event-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            width: 270px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .event-card:hover {
+            transform: translateY(-8px);
+            border-color: #e94560;
+        }
+
+        .event-card h3 {
+            color: #0f3460;
+            font-size: 1.3em;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .event-card .meta {
+            font-size: 0.92em;
+            color: #555;
+            margin-bottom: 4px;
+        }
+
+        .event-card .meta strong {
+            color: #e94560;
+        }
+
+        .event-card .desc {
+            font-size: 0.92em;
+            color: #666;
+            margin: 10px 0 15px;
+            flex-grow: 1;
+            text-align: justify;
+        }
+
+        .btn-register {
+            display: block;
+            text-align: center;
+            background: #e94560;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 10px 0;
+            font-weight: 600;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-decoration: none;
+        }
+
+        .form-section {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        .reg-form {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 45%;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            color: #0f3460;
+            margin-bottom: 6px;
+            font-size: 0.95em;
+        }
+
+        .form-group input,
+        .form-group select {
+            padding: 10px 12px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.98em;
+            transition: border-color 0.3s ease;
+            background: #fafbfc;
+            width: 100%;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #0f3460;
+            outline: none;
+            background: #fff;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 25px;
+            padding: 8px 0;
+        }
+
+        .radio-group label {
+            font-weight: 500;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 15px;
+            flex: 1 1 100%;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .btn-submit {
+            background: #0f3460;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            padding: 12px 30px;
+            font-weight: 600;
+            font-size: 1.05em;
+            cursor: pointer;
+        }
+
+        .btn-reset {
+            background: #e0e0e0;
+            color: #333;
+            border: none;
+            border-radius: 6px;
+            padding: 12px 30px;
+            font-weight: 600;
+            font-size: 1.05em;
+            cursor: pointer;
+        }
+
+        .faq-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 18px 22px;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .faq-question {
+            font-weight: 700;
+            color: #0f3460;
+            font-size: 1.05em;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-answer {
+            color: #555;
+            padding-left: 38px;
+            font-size: 0.97em;
+        }
+
+        .faq-answer::before {
+            content: "A";
+            font-weight: 700;
+            display: inline-block;
+            width: 26px;
+        }
+
+        .footer {
+            background-color: #0f3460;
+            color: #fff;
+            text-align: center;
+            padding: 22px 20px;
+            margin-top: 20px;
+            border-top: 4px solid #e94560;
+        }
